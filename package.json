@@ -1,0 +1,15 @@
+{
+  "name": "edilberto-hub-theme",
+  "version": "1.0.0",
+  "description": "CSS build process for the theme",
+  "scripts": {
+    "build": "postcss ./assets/css/input.css -o ./style.css"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.19",
+    "postcss": "^8.4.38",
+    "postcss-banner": "^4.0.1",
+    "postcss-cli": "^11.0.0",
+    "tailwindcss": "^3.4.3"
+  }
+}
